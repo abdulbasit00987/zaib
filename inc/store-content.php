@@ -27,22 +27,22 @@ function mrzaib_store_products() {
 		array(
 			'name'     => 'Kahn-vahl',
 			'slug'     => 'kahn-vahl-perfume',
-			'subtitle' => 'Long Lasting Fresh Perfume for Men | 50ml',
+			'subtitle' => 'Long Lasting Fresh Aquatic Unisex Perfume for Men & Women | 50ml',
 			'sku'      => 'MZ-KAHNVAHL-50',
 			'regular'  => '4000',
 			'sale'     => '3000',
-			'cats'     => array( 'men' ),
+			'cats'     => array( 'unisex' ),
 			'images'   => array( 'kahn-vahl-main.jpg', 'kahn-vahl-banner.jpg', 'kahn-vahl-notes-top.jpg', 'kahn-vahl-notes-middle.jpg', 'kahn-vahl-notes-base.jpg' ),
-			'alts'     => array( 'Kahn-vahl long lasting perfume for men by MR ZAIB 50ml blue bottle', 'MR ZAIB Kahn-vahl men perfume fragrance notes', 'Kahn-vahl top notes coconut water fresh aquatic perfume', 'Kahn-vahl middle notes jasmine and iris', 'Kahn-vahl base notes vanilla sandalwood amber' ),
+			'alts'     => array( 'Kahn-vahl long lasting unisex perfume for men and women by MR ZAIB 50ml blue bottle', 'MR ZAIB Kahn-vahl unisex perfume fragrance notes', 'Kahn-vahl top notes coconut water fresh aquatic perfume', 'Kahn-vahl middle notes jasmine and iris', 'Kahn-vahl base notes vanilla sandalwood amber' ),
 			'notes'    => array(
 				'Top Notes'    => 'Coconut Water',
 				'Middle Notes' => 'Jasmine, Iris',
 				'Base Notes'   => 'Vanilla, Sandalwood, Amber',
 			),
-			'short'    => '<p><strong>Kahn-vahl by MR ZAIB</strong> is a long lasting, fresh aquatic perfume for men. It opens with cool <strong>coconut water</strong>, flows into an elegant heart of <strong>jasmine and iris</strong>, and settles on a warm, smooth base of <strong>vanilla, sandalwood and amber</strong>. A clean, classy men\'s fragrance for daily wear, office and evenings.</p>'
-				. '<ul><li><strong>Top Notes:</strong> Coconut Water</li><li><strong>Middle Notes:</strong> Jasmine, Iris</li><li><strong>Base Notes:</strong> Vanilla, Sandalwood, Amber</li><li><strong>Size:</strong> 50ml</li><li><strong>For:</strong> Men</li></ul>',
-			'long'     => '<h2>Kahn-vahl: Long Lasting Fresh Perfume for Men in Pakistan</h2>'
-				. '<p><strong>Kahn-vahl</strong> is a premium men\'s perfume from <strong>MR ZAIB Luxury Perfumes</strong>, made for the man who wants to <em>leave his presence</em>. It opens fresh and bright, becomes refined in the heart and dries down warm and creamy on the skin. Fresh enough for hot days in Pakistan, smooth enough for formal evenings.</p>'
+			'short'    => '<p><strong>Kahn-vahl by MR ZAIB</strong> is a long lasting, fresh aquatic unisex perfume for men and women. It opens with cool <strong>coconut water</strong>, flows into an elegant heart of <strong>jasmine and iris</strong>, and settles on a warm, smooth base of <strong>vanilla, sandalwood and amber</strong>. A clean, classy unisex fragrance for daily wear, office and evenings.</p>'
+				. '<ul><li><strong>Top Notes:</strong> Coconut Water</li><li><strong>Middle Notes:</strong> Jasmine, Iris</li><li><strong>Base Notes:</strong> Vanilla, Sandalwood, Amber</li><li><strong>Size:</strong> 50ml</li><li><strong>For:</strong> Men &amp; Women (Unisex)</li></ul>',
+			'long'     => '<h2>Kahn-vahl: Long Lasting Fresh Unisex Perfume for Men and Women in Pakistan</h2>'
+				. '<p><strong>Kahn-vahl</strong> is a premium unisex perfume from <strong>MR ZAIB Luxury Perfumes</strong>, made for men and women who want to <em>leave their presence</em>. It opens fresh and bright, becomes refined in the heart and dries down warm and creamy on the skin. Fresh enough for hot days in Pakistan, smooth enough for formal evenings.</p>'
 				. '<h3>Fragrance Notes of Kahn-vahl</h3>'
 				. '<p><strong>Top Notes: Coconut Water.</strong> The first spray is cool, clean and watery, a light tropical freshness that feels effortless in warm weather.</p>'
 				. '<p><strong>Middle Notes: Jasmine and Iris.</strong> White jasmine adds a soft floral glow, while iris brings a powdery, polished elegance that makes the scent feel expensive.</p>'
@@ -50,16 +50,16 @@ function mrzaib_store_products() {
 				. '<h3>Fragrance Profile</h3>'
 				. '<ul><li><strong>Family:</strong> Fresh Aquatic, Floral, Woody Amber</li><li><strong>Character:</strong> Clean, fresh, elegant, warm</li><li><strong>Best season:</strong> Summer and all year round</li><li><strong>Occasions:</strong> Office, daily wear, university, dinners, date nights and gatherings</li></ul>'
 				. '<h3>Why Choose MR ZAIB Kahn-vahl?</h3>'
-				. '<ul><li>Fresh aquatic opening with a warm vanilla, sandalwood and amber base</li><li>Long lasting fragrance with a noticeable trail</li><li>Luxurious 50ml crystal-cut blue bottle with gold crown cap, a perfect gift for men</li><li>Premium quality at Rs. 3,000</li><li>Cash on Delivery all over Pakistan</li></ul>'
+				. '<ul><li>Fresh aquatic opening with a warm vanilla, sandalwood and amber base</li><li>Long lasting unisex fragrance with a noticeable trail</li><li>Suits him, suits her, or share one bottle</li><li>Luxurious 50ml crystal-cut blue bottle with gold crown cap, a perfect gift for him or her</li><li>Premium quality at Rs. 3,000</li><li>Cash on Delivery all over Pakistan</li></ul>'
 				. '<h3>How to Apply</h3>'
 				. '<p>Spray 3 to 4 times on pulse points (neck, wrists, chest and behind the ears) from about 15 cm. Apply on clean, moisturised skin and do not rub, so the fragrance lasts longer.</p>'
-				. '<p>Looking for the <strong>best perfume for men in Pakistan</strong> that smells fresh, classy and lasts all day? Order <strong>Kahn-vahl by MR ZAIB</strong> online today.</p>',
-			'tags'     => array( 'Kahn-vahl', 'Perfume for Men', 'Men Perfume Pakistan', 'Long Lasting Perfume', 'Fresh Perfume', 'Aquatic Perfume', 'Coconut Perfume', 'Vanilla Perfume', 'Sandalwood Perfume', 'Amber Perfume', 'Summer Perfume', 'Office Perfume', 'Gift for Men', 'Luxury Perfume', 'MR ZAIB' ),
+				. '<p>Looking for the <strong>best unisex perfume in Pakistan</strong> that smells fresh, classy and lasts all day? Order <strong>Kahn-vahl by MR ZAIB</strong> online today.</p>',
+			'tags'     => array( 'Kahn-vahl', 'Unisex Perfume', 'Perfume for Men and Women', 'Unisex Perfume Pakistan', 'Long Lasting Perfume', 'Fresh Perfume', 'Aquatic Perfume', 'Coconut Perfume', 'Vanilla Perfume', 'Sandalwood Perfume', 'Amber Perfume', 'Summer Perfume', 'Office Perfume', 'Gift for Him and Her', 'Luxury Perfume', 'MR ZAIB' ),
 			'seo'      => array(
-				'title'    => 'Kahn-vahl Long Lasting Perfume for Men 50ml | MR ZAIB Pakistan',
-				'desc'     => 'Shop Kahn-vahl by MR ZAIB, a fresh long lasting perfume for men with coconut water, jasmine, iris, vanilla, sandalwood and amber. 50ml, Rs. 3,000. COD in Pakistan.',
-				'focus'    => 'Kahn-vahl perfume for men',
-				'keywords' => 'Kahn-vahl perfume, Kahn-vahl perfume for men, MR ZAIB perfume, perfume for men, men perfume Pakistan, long lasting perfume for men, fresh perfume for men, aquatic perfume, coconut water perfume, vanilla sandalwood amber perfume, best perfume for men in Pakistan, summer perfume for men, office perfume for men, luxury perfume Pakistan, perfume under 3000',
+				'title'    => 'Kahn-vahl Long Lasting Unisex Perfume 50ml | MR ZAIB Pakistan',
+				'desc'     => 'Shop Kahn-vahl by MR ZAIB, a fresh long lasting unisex perfume for men and women with coconut water, jasmine, iris, vanilla, sandalwood and amber. 50ml, Rs. 3,000. COD in Pakistan.',
+				'focus'    => 'Kahn-vahl unisex perfume',
+				'keywords' => 'Kahn-vahl perfume, Kahn-vahl unisex perfume, MR ZAIB perfume, unisex perfume, unisex perfume Pakistan, perfume for men and women, long lasting unisex perfume, fresh unisex perfume, aquatic perfume, coconut water perfume, vanilla sandalwood amber perfume, best unisex perfume in Pakistan, summer perfume, office perfume, luxury perfume Pakistan, perfume under 3000',
 			),
 		),
 		array(
@@ -103,22 +103,22 @@ function mrzaib_store_products() {
 		array(
 			'name'     => 'Zay-ab',
 			'slug'     => 'zay-ab-perfume',
-			'subtitle' => 'Long Lasting Oriental Perfume for Men | 50ml',
+			'subtitle' => 'Long Lasting Oriental Perfume for Women | 50ml',
 			'sku'      => 'MZ-ZAYAB-50',
 			'regular'  => '2499',
 			'sale'     => '2000',
-			'cats'     => array( 'men' ),
+			'cats'     => array( 'women' ),
 			'images'   => array( 'zay-ab-main.jpg', 'zay-ab-banner.jpg', 'zay-ab-notes-top.jpg', 'zay-ab-notes-middle.jpg', 'zay-ab-notes-base.jpg' ),
-			'alts'     => array( 'Zay-ab long lasting oriental perfume for men by MR ZAIB 50ml red bottle', 'MR ZAIB Zay-ab men perfume fragrance notes', 'Zay-ab top notes aldehydes lily of the valley rose', 'Zay-ab middle notes frankincense mystikal labdanum', 'Zay-ab base notes white musk benzoin ambergris' ),
+			'alts'     => array( 'Zay-ab long lasting oriental perfume for women by MR ZAIB 50ml red bottle', 'MR ZAIB Zay-ab women perfume fragrance notes', 'Zay-ab top notes aldehydes lily of the valley rose', 'Zay-ab middle notes frankincense mystikal labdanum', 'Zay-ab base notes white musk benzoin ambergris' ),
 			'notes'    => array(
 				'Top Notes'    => 'Aldehydes, Lily of the Valley, Rose',
 				'Middle Notes' => 'Frankincense, Mystikal, Labdanum',
 				'Base Notes'   => 'White Musk, Benzoin, Ambergris',
 			),
-			'short'    => '<p><strong>Zay-ab by MR ZAIB</strong> is a long lasting oriental perfume for men. It opens with sparkling <strong>aldehydes, lily of the valley and rose</strong>, deepens into a smoky, resinous heart of <strong>frankincense, mystikal and labdanum</strong>, and settles on a warm, sensual base of <strong>white musk, benzoin and ambergris</strong>. A royal, rich fragrance for evenings, weddings and special occasions.</p>'
-				. '<ul><li><strong>Top Notes:</strong> Aldehydes, Lily of the Valley, Rose</li><li><strong>Middle Notes:</strong> Frankincense, Mystikal, Labdanum</li><li><strong>Base Notes:</strong> White Musk, Benzoin, Ambergris</li><li><strong>Size:</strong> 50ml</li><li><strong>For:</strong> Men</li></ul>',
-			'long'     => '<h2>Zay-ab: Long Lasting Oriental Perfume for Men in Pakistan</h2>'
-				. '<p><strong>Zay-ab</strong> is a royal oriental fragrance from <strong>MR ZAIB Luxury Perfumes</strong>, made for the man who wants to <em>leave his presence</em> wherever he goes. Bright rose and aldehydes on top, smoky incense and resins in the heart, and a warm musky-amber trail that stays for hours.</p>'
+			'short'    => '<p><strong>Zay-ab by MR ZAIB</strong> is a long lasting oriental perfume for women. It opens with sparkling <strong>aldehydes, lily of the valley and rose</strong>, deepens into a smoky, resinous heart of <strong>frankincense, mystikal and labdanum</strong>, and settles on a warm, sensual base of <strong>white musk, benzoin and ambergris</strong>. A royal, rich fragrance for evenings, weddings and special occasions.</p>'
+				. '<ul><li><strong>Top Notes:</strong> Aldehydes, Lily of the Valley, Rose</li><li><strong>Middle Notes:</strong> Frankincense, Mystikal, Labdanum</li><li><strong>Base Notes:</strong> White Musk, Benzoin, Ambergris</li><li><strong>Size:</strong> 50ml</li><li><strong>For:</strong> Women</li></ul>',
+			'long'     => '<h2>Zay-ab: Long Lasting Oriental Perfume for Women in Pakistan</h2>'
+				. '<p><strong>Zay-ab</strong> is a royal oriental fragrance from <strong>MR ZAIB Luxury Perfumes</strong>, made for the woman who wants to <em>leave her presence</em> wherever she goes. Bright rose and aldehydes on top, smoky incense and resins in the heart, and a warm musky-amber trail that stays for hours.</p>'
 				. '<h3>Fragrance Notes of Zay-ab</h3>'
 				. '<p><strong>Top Notes: Aldehydes, Lily of the Valley and Rose.</strong> A delicate, sparkling opening: fresh aldehydes lift a soft bouquet of lily of the valley and velvety red rose.</p>'
 				. '<p><strong>Middle Notes: Frankincense, Mystikal and Labdanum.</strong> The heart turns deep and mysterious, with smoky frankincense, resinous mystikal and rich, leathery labdanum giving Zay-ab its oriental, oud-like character.</p>'
@@ -126,16 +126,16 @@ function mrzaib_store_products() {
 				. '<h3>Fragrance Profile</h3>'
 				. '<ul><li><strong>Family:</strong> Oriental, Incense, Amber Musk</li><li><strong>Character:</strong> Royal, smoky, warm, sensual</li><li><strong>Best season:</strong> Winter, autumn and evenings all year</li><li><strong>Occasions:</strong> Weddings, Eid, Jummah, dinners, formal events and special nights</li></ul>'
 				. '<h3>Why Choose MR ZAIB Zay-ab?</h3>'
-				. '<ul><li>Rich oriental blend of rose, frankincense, labdanum and ambergris</li><li>Long lasting fragrance with a strong, elegant trail</li><li>Luxurious 50ml crystal-cut red bottle with gold crown cap, a perfect gift for men</li><li>Premium quality at Rs. 2,000</li><li>Cash on Delivery all over Pakistan</li></ul>'
+				. '<ul><li>Rich oriental blend of rose, frankincense, labdanum and ambergris</li><li>Long lasting women\'s fragrance with a strong, elegant trail</li><li>Luxurious 50ml crystal-cut red bottle with gold crown cap, a perfect gift for her</li><li>Premium quality at Rs. 2,000</li><li>Cash on Delivery all over Pakistan</li></ul>'
 				. '<h3>How to Apply</h3>'
 				. '<p>Spray 3 to 4 times on pulse points (neck, wrists, chest and behind the ears) from about 15 cm. Apply on clean, moisturised skin and do not rub, so the fragrance lasts longer.</p>'
-				. '<p>Looking for the <strong>best oriental perfume for men in Pakistan</strong> that smells royal and lasts all day? Order <strong>Zay-ab by MR ZAIB</strong> online today.</p>',
-			'tags'     => array( 'Zay-ab', 'Zayab Perfume', 'Perfume for Men', 'Men Perfume Pakistan', 'Long Lasting Perfume', 'Oriental Perfume', 'Incense Perfume', 'Frankincense Perfume', 'Rose Perfume', 'Musk Perfume', 'Amber Perfume', 'Winter Perfume', 'Wedding Perfume', 'Gift for Men', 'Luxury Perfume', 'MR ZAIB' ),
+				. '<p>Looking for the <strong>best oriental perfume for women in Pakistan</strong> that smells royal and lasts all day? Order <strong>Zay-ab by MR ZAIB</strong> online today.</p>',
+			'tags'     => array( 'Zay-ab', 'Zayab Perfume', 'Perfume for Women', 'Women Perfume Pakistan', 'Ladies Perfume', 'Long Lasting Perfume', 'Oriental Perfume', 'Incense Perfume', 'Frankincense Perfume', 'Rose Perfume', 'Musk Perfume', 'Amber Perfume', 'Winter Perfume', 'Wedding Perfume', 'Gift for Her', 'Luxury Perfume', 'MR ZAIB' ),
 			'seo'      => array(
-				'title'    => 'Zay-ab Long Lasting Oriental Perfume for Men 50ml | MR ZAIB',
-				'desc'     => 'Shop Zay-ab (Zayab) by MR ZAIB, a long lasting oriental perfume for men with rose, frankincense, labdanum, musk and ambergris. 50ml, Rs. 2,000. COD in Pakistan.',
-				'focus'    => 'Zay-ab perfume for men',
-				'keywords' => 'Zay-ab perfume, Zayab perfume, Zay-ab perfume for men, MR ZAIB perfume, perfume for men, men perfume Pakistan, long lasting perfume for men, oriental perfume for men, frankincense perfume, incense perfume, rose musk perfume, ambergris perfume, wedding perfume for men, winter perfume for men, luxury perfume Pakistan, perfume under 3000',
+				'title'    => 'Zay-ab Long Lasting Oriental Perfume for Women 50ml | MR ZAIB',
+				'desc'     => 'Shop Zay-ab (Zayab) by MR ZAIB, a long lasting oriental perfume for women with rose, frankincense, labdanum, musk and ambergris. 50ml, Rs. 2,000. COD in Pakistan.',
+				'focus'    => 'Zay-ab perfume for women',
+				'keywords' => 'Zay-ab perfume, Zayab perfume, Zay-ab perfume for women, MR ZAIB perfume, perfume for women, women perfume Pakistan, ladies perfume, long lasting perfume for women, oriental perfume for women, frankincense perfume, incense perfume, rose musk perfume, ambergris perfume, wedding perfume for women, winter perfume for women, best oriental perfume for women in Pakistan, luxury perfume Pakistan, perfume under 3000',
 			),
 		),
 		array(
@@ -1193,3 +1193,81 @@ function mrzaib_apply_prices_v2() {
 	update_option( 'mrzaib_price_v', MRZAIB_PRICE_V );
 }
 add_action( 'admin_init', 'mrzaib_apply_prices_v2', 30 );
+
+/**
+ * Category change (user, 2026-11-21): Kahn-vahl -> Unisex, Zay-ab -> Women.
+ * Runs once in admin: moves both products to the new category and refreshes their theme texts
+ * (short/long description, subtitle, tags, Yoast title/description/focus keyphrase). Photos,
+ * prices, reviews and videos are not touched. Bump MRZAIB_RECAT_V to run again.
+ */
+define( 'MRZAIB_RECAT_V', 1 );
+
+function mrzaib_apply_recat_v1() {
+	if ( ! function_exists( 'wc_get_product' ) || ! function_exists( 'mrzaib_install_categories' ) ) {
+		return;
+	}
+	$cats = mrzaib_install_categories();
+	foreach ( mrzaib_store_products() as $d ) {
+		if ( ! in_array( $d['slug'], array( 'kahn-vahl-perfume', 'zay-ab-perfume' ), true ) ) {
+			continue;
+		}
+		$ex = mrzaib_find_store_product( $d );
+		if ( ! $ex || 'trash' === get_post_status( $ex[0] ) ) {
+			continue;
+		}
+		$prod = wc_get_product( $ex[0] );
+		if ( ! $prod ) {
+			continue;
+		}
+		$ids = array();
+		foreach ( $d['cats'] as $s ) {
+			if ( isset( $cats[ $s ] ) ) {
+				$ids[] = (int) $cats[ $s ];
+			}
+		}
+		// Keep any extra categories the admin added (e.g. Tester), drop only Men / Women / Unisex.
+		$gender = array_filter( array( $cats['men'] ?? 0, $cats['women'] ?? 0, $cats['unisex'] ?? 0 ) );
+		$keep   = array_diff( array_map( 'intval', $prod->get_category_ids() ), array_map( 'intval', $gender ) );
+		$prod->set_category_ids( array_values( array_unique( array_merge( $ids, $keep ) ) ) );
+		$prod->set_short_description( $d['short'] );
+		$prod->set_description( $d['long'] );
+		$pid = $prod->save();
+		wp_set_object_terms( $pid, $d['tags'], 'product_tag' );
+		update_post_meta( $pid, '_mrzaib_subtitle', $d['subtitle'] );
+		update_post_meta( $pid, '_yoast_wpseo_title', $d['seo']['title'] );
+		update_post_meta( $pid, '_yoast_wpseo_metadesc', $d['seo']['desc'] );
+		update_post_meta( $pid, '_yoast_wpseo_focuskw', $d['seo']['focus'] );
+		foreach ( array_merge( array( $prod->get_image_id() ), $prod->get_gallery_image_ids() ) as $k => $aid ) {
+			if ( $aid && isset( $d['alts'][ $k ] ) && (string) get_post_meta( $aid, '_mrzaib_src', true ) !== '' ) {
+				update_post_meta( $aid, '_wp_attachment_image_alt', $d['alts'][ $k ] );
+			}
+		}
+	}
+	// Hero slide links still pointing at the old Men category for these two slides.
+	if ( function_exists( 'mrzaib_hero_defaults' ) && function_exists( 'mrzaib_cat_link' ) ) {
+		foreach ( mrzaib_hero_defaults() as $i => $hd ) {
+			$b = basename( (string) strtok( $hd[0], '?' ) );
+			if ( in_array( $b, array( 'hero-1-desktop.jpg', 'hero-4-desktop.jpg' ), true ) ) {
+				$cur = (string) get_theme_mod( 'mrzaib_hero_link_' . $i, '' );
+				if ( '' === $cur || untrailingslashit( $cur ) === untrailingslashit( mrzaib_cat_link( 'men' ) ) ) {
+					set_theme_mod( 'mrzaib_hero_link_' . $i, $hd[2] );
+				}
+			}
+		}
+	}
+	if ( function_exists( 'mrzaib_install_blogs' ) ) {
+		mrzaib_install_blogs( 'kahn-vahl-fresh-aquatic-perfume-for-men' );
+		mrzaib_install_blogs( 'zay-ab-oriental-frankincense-perfume-for-men' );
+	}
+	update_option( 'mrzaib_recat_v', MRZAIB_RECAT_V );
+}
+
+add_action( 'admin_init', function () {
+	if ( (int) get_option( 'mrzaib_recat_v' ) >= MRZAIB_RECAT_V || ! current_user_can( 'manage_woocommerce' ) || wp_doing_ajax() ) {
+		return;
+	}
+	if ( function_exists( 'mrzaib_data_ready' ) && ! mrzaib_data_ready() ) {
+		return;
+	}
+	mrzaib_apply_recat_v1();
+}, 45 );

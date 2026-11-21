@@ -150,10 +150,10 @@ if ( ! defined( 'MRZAIB_HERO_MAX' ) ) {
 /** Built-in hero slides (desktop, mobile, link, alt). */
 function mrzaib_hero_defaults() {
 	$d = array(
-		1 => array( mrzaib_img( 'hero-1-desktop.jpg' ), mrzaib_img( 'hero-1-mobile.jpg' ), mrzaib_cat_link( 'men' ), 'Kahn-vahl perfume for men by MR ZAIB' ),
+		1 => array( mrzaib_img( 'hero-1-desktop.jpg' ), mrzaib_img( 'hero-1-mobile.jpg' ), mrzaib_product_slug_link( 'kahn-vahl-perfume', 'unisex' ), 'Kahn-vahl long lasting unisex perfume for men and women by MR ZAIB' ),
 		2 => array( mrzaib_img( 'hero-2-desktop.jpg' ), mrzaib_img( 'hero-2-mobile.jpg' ), mrzaib_cat_link( 'unisex' ), 'Arvon unisex perfume by MR ZAIB' ),
 		3 => array( mrzaib_img( 'hero-3-desktop.jpg' ), mrzaib_img( 'hero-3-mobile.jpg' ), mrzaib_shop_link(), 'The MR ZAIB luxury perfume collection' ),
-		4 => array( mrzaib_img( 'hero-4-desktop.jpg' ), mrzaib_img( 'hero-4-mobile.jpg' ), mrzaib_product_slug_link( 'zay-ab-perfume', 'men' ), 'Zay-ab long lasting oriental perfume for men by MR ZAIB' ),
+		4 => array( mrzaib_img( 'hero-4-desktop.jpg' ), mrzaib_img( 'hero-4-mobile.jpg' ), mrzaib_product_slug_link( 'zay-ab-perfume', 'women' ), 'Zay-ab long lasting oriental perfume for women by MR ZAIB' ),
 		5 => array( mrzaib_img( 'hero-5-desktop.jpg' ), mrzaib_img( 'hero-5-mobile.jpg' ), mrzaib_product_slug_link( 'hoor-perfume', 'women' ), 'Hoor long lasting floral perfume for women by MR ZAIB' ),
 		6 => array( mrzaib_img( 'hero-6-desktop.jpg' ), mrzaib_img( 'hero-6-mobile.jpg' ), mrzaib_product_slug_link( 'kireza-perfume', 'women' ), 'Kireza long lasting perfume for women by MR ZAIB' ),
 		7 => array( mrzaib_img( 'hero-7-desktop.jpg' ), mrzaib_img( 'hero-7-mobile.jpg' ), mrzaib_product_slug_link( 'oud-x-perfume', 'unisex' ), 'OUD X long lasting unisex oud perfume by MR ZAIB' ),

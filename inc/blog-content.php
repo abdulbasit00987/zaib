@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MRZAIB_BLOG_V', 11 );
+define( 'MRZAIB_BLOG_V', 12 );
 
 /** Fragrance-notes block used inside the articles. */
 function mrzaib_blog_notes_html( $top, $heart, $base ) {
@@ -56,22 +56,23 @@ function mrzaib_blog_posts() {
 	return array(
 		array(
 			'slug'    => 'kahn-vahl-fresh-aquatic-perfume-for-men',
-			'title'   => 'Kahn-vahl: The Fresh Aquatic Perfume Every Man Needs for Pakistani Summers',
+			'title'   => 'Kahn-vahl: The Fresh Aquatic Unisex Perfume for Pakistani Summers',
 			'product' => 'kahn-vahl-perfume',
 			'name'    => 'Kahn-vahl',
 			'image'   => 'blog-kahn-vahl.jpg',
-			'alt'     => 'Kahn-vahl fresh aquatic perfume for men by MR ZAIB blue bottle',
-			'excerpt' => 'Cool coconut water, polished jasmine and iris, and a warm vanilla, sandalwood and amber base. Here is why Kahn-vahl is the easiest signature scent for hot days, the office and evenings out.',
-			'tags'    => array( 'Kahn-vahl', 'Perfume for Men', 'Summer Perfume', 'Aquatic Perfume', 'Office Perfume' ),
-			'seo'     => array( 'Kahn-vahl Perfume for Men: Notes, Longevity & When to Wear | MR ZAIB', 'Kahn-vahl by MR ZAIB is a fresh aquatic perfume for men with coconut water, jasmine, iris, vanilla, sandalwood and amber. Notes, occasions and tips.', 'Kahn-vahl perfume' ),
+			'alt'     => 'Kahn-vahl fresh aquatic unisex perfume for men and women by MR ZAIB blue bottle',
+			'excerpt' => 'Cool coconut water, polished jasmine and iris, and a warm vanilla, sandalwood and amber base. Here is why Kahn-vahl is the easiest unisex signature scent for men and women on hot days, at the office and on evenings out.',
+			'tags'    => array( 'Kahn-vahl', 'Unisex Perfume', 'Perfume for Men and Women', 'Summer Perfume', 'Aquatic Perfume', 'Office Perfume' ),
+			'seo'     => array( 'Kahn-vahl Unisex Perfume: Notes, Longevity & When to Wear | MR ZAIB', 'Kahn-vahl by MR ZAIB is a fresh aquatic unisex perfume for men and women with coconut water, jasmine, iris, vanilla, sandalwood and amber. Notes, occasions and tips.', 'Kahn-vahl perfume' ),
 			'body'    => array(
-				'intro' => '<p>When the temperature in Karachi or Lahore climbs past 40, heavy perfumes start to feel like a wool coat. That is exactly the gap <strong>Kahn-vahl by MR ZAIB</strong> was made to fill: a <strong>fresh aquatic perfume for men</strong> that stays clean and cool at noon, yet still feels refined when you walk into a dinner at night.</p><p>It comes in a deep blue 50ml bottle with a gold crown cap, and the scent matches the look: calm, confident and quietly luxurious.</p>',
+				'intro' => '<p>When the temperature in Karachi or Lahore climbs past 40, heavy perfumes start to feel like a wool coat. That is exactly the gap <strong>Kahn-vahl by MR ZAIB</strong> was made to fill: a <strong>fresh aquatic unisex perfume for men and women</strong> that stays clean and cool at noon, yet still feels refined when you walk into a dinner at night.</p><p>It comes in a deep blue 50ml bottle with a gold crown cap, and the scent matches the look: calm, confident and quietly luxurious.</p>',
 				'notes' => array( 'Coconut Water', 'Jasmine, Iris', 'Vanilla, Sandalwood, Amber' ),
 				'story' => '<h2>What Kahn-vahl Smells Like</h2><p>The first spray is pure refreshment. <strong>Coconut water</strong> is not the sweet, sun-cream coconut you might expect. It is light, watery and slightly milky, like the first sip from a fresh green coconut on a hot afternoon.</p><p>Within minutes the heart opens. <strong>Jasmine</strong> adds a soft white-floral glow, and <strong>iris</strong> gives a powdery, polished finish that makes the perfume feel expensive rather than sporty. This is where Kahn-vahl moves from "fresh" to "classy".</p><p>The dry-down is where it earns its place as a long lasting perfume. <strong>Sandalwood</strong> brings creamy wood, <strong>vanilla</strong> adds a gentle sweetness, and <strong>amber</strong> wraps everything in warmth. Hours later, people near you notice a clean, warm trail rather than a loud cloud.</p>',
-				'wear'  => '<h2>When to Wear Kahn-vahl</h2><ul><li><strong>Office and university:</strong> fresh, non-intrusive and safe in closed rooms.</li><li><strong>Summer days:</strong> the aquatic opening feels cooling in humid weather.</li><li><strong>Casual dinners and date nights:</strong> the vanilla and amber base gives it a warm, close-to-skin finish.</li><li><strong>Gifting:</strong> the blue crystal-cut bottle looks premium on any shelf, a safe gift for a brother, husband or friend.</li></ul>',
+				'wear'  => '<h2>When to Wear Kahn-vahl</h2><ul><li><strong>Office and university:</strong> fresh, non-intrusive and safe in closed rooms.</li><li><strong>Summer days:</strong> the aquatic opening feels cooling in humid weather.</li><li><strong>Casual dinners and date nights:</strong> the vanilla and amber base gives it a warm, close-to-skin finish.</li><li><strong>Gifting:</strong> the blue crystal-cut bottle looks premium on any shelf, a safe gift for a brother, sister, husband, wife or friend.</li><li><strong>Couples:</strong> one fresh bottle both partners can share.</li></ul>',
 				'tip'   => '<strong>Two to three sprays are enough for the office.</strong> Save a fourth spray on the chest for evenings, where the warm base can shine.',
 				'faq'   => array(
 					'Is Kahn-vahl a summer perfume?' => 'Yes. Its coconut-water opening is fresh and watery, which makes it ideal for hot Pakistani summers, while the amber base keeps it wearable all year.',
+					'Is Kahn-vahl for men or women?' => 'Both. Kahn-vahl is a unisex perfume: the fresh coconut water and woods suit men, and the jasmine, iris and vanilla suit women.',
 					'Is Kahn-vahl good for the office?' => 'It is one of the safest office scents in the MR ZAIB range: clean, polished and never overpowering in closed rooms.',
 					'How long does Kahn-vahl last?' => 'Longevity depends on skin and weather. Applied on moisturised pulse points, the warm sandalwood, vanilla and amber base stays with you for many hours.',
 				),
@@ -104,22 +105,23 @@ function mrzaib_blog_posts() {
 		),
 		array(
 			'slug'    => 'zay-ab-oriental-frankincense-perfume-for-men',
-			'title'   => 'Zay-ab: An Oriental Frankincense Perfume for Men Who Love Depth',
+			'title'   => 'Zay-ab: An Oriental Frankincense Perfume for Women Who Love Depth',
 			'product' => 'zay-ab-perfume',
 			'name'    => 'Zay-ab',
 			'image'   => 'blog-zay-ab.jpg',
-			'alt'     => 'Zay-ab oriental perfume for men by MR ZAIB red bottle',
-			'excerpt' => 'Sparkling aldehydes and rose open into smoky frankincense and labdanum, then settle on musk, benzoin and ambergris. Zay-ab is MR ZAIB\'s oriental signature for men.',
-			'tags'    => array( 'Zay-ab', 'Oriental Perfume', 'Perfume for Men', 'Frankincense Perfume', 'Winter Perfume' ),
-			'seo'     => array( 'Zay-ab Oriental Perfume for Men: Notes & Occasions | MR ZAIB Blog', 'Zay-ab by MR ZAIB is a long lasting oriental perfume for men with aldehydes, rose, frankincense, labdanum, white musk, benzoin and ambergris.', 'Zay-ab perfume' ),
+			'alt'     => 'Zay-ab oriental perfume for women by MR ZAIB red bottle',
+			'excerpt' => 'Sparkling aldehydes and rose open into smoky frankincense and labdanum, then settle on musk, benzoin and ambergris. Zay-ab is MR ZAIB\'s oriental signature for women.',
+			'tags'    => array( 'Zay-ab', 'Oriental Perfume', 'Perfume for Women', 'Ladies Perfume', 'Frankincense Perfume', 'Winter Perfume' ),
+			'seo'     => array( 'Zay-ab Oriental Perfume for Women: Notes & Occasions | MR ZAIB Blog', 'Zay-ab by MR ZAIB is a long lasting oriental perfume for women with aldehydes, rose, frankincense, labdanum, white musk, benzoin and ambergris.', 'Zay-ab perfume' ),
 			'body'    => array(
-				'intro' => '<p>Oriental perfumes have deep roots in our culture: incense at home, resins in old attar shops, warm ambers at Eid. <strong>Zay-ab by MR ZAIB</strong> takes that heritage and turns it into a modern, <strong>long lasting oriental perfume for men</strong> that feels at home in a suit as much as in a kurta.</p>',
+				'intro' => '<p>Oriental perfumes have deep roots in our culture: incense at home, resins in old attar shops, warm ambers at Eid. <strong>Zay-ab by MR ZAIB</strong> takes that heritage and turns it into a modern, <strong>long lasting oriental perfume for women</strong> that feels at home with a formal dress as much as with a shalwar kameez or dupatta.</p>',
 				'notes' => array( 'Aldehydes, Lily of the Valley, Rose', 'Frankincense, Mystikal, Labdanum', 'White Musk, Benzoin, Ambergris' ),
-				'story' => '<h2>What Zay-ab Smells Like</h2><p>Zay-ab opens with a bright, clean sparkle. <strong>Aldehydes</strong> give that crisp, fizzy "freshly pressed shirt" feeling, softened by <strong>lily of the valley</strong> and a touch of <strong>rose</strong>.</p><p>Then the character shows. <strong>Frankincense</strong> brings a smoky, resinous, almost spiritual warmth, and <strong>labdanum</strong> adds a rich, leathery amber depth. The <strong>mystikal</strong> accord makes the heart feel mysterious and smooth rather than heavy.</p><p>The base is soft and lasting: clean <strong>white musk</strong>, sweet balsamic <strong>benzoin</strong> and the salty, skin-like glow of <strong>ambergris</strong>. It sits close to the skin and stays there, the kind of trail that is noticed in a hug or a handshake.</p>',
-				'wear'  => '<h2>When to Wear Zay-ab</h2><ul><li><strong>Jummah, Eid and family gatherings:</strong> the incense heart feels traditional and respectful.</li><li><strong>Formal evenings:</strong> refined and mature with a suit or sherwani.</li><li><strong>Autumn and winter:</strong> resins and amber shine in cool air.</li><li><strong>Office in cooler months:</strong> two sprays give a quiet, confident aura.</li></ul>',
-				'tip'   => '<strong>Spray on fabric for the incense effect.</strong> A light mist on a shawl or jacket keeps the frankincense heart noticeable for the whole evening.',
+				'story' => '<h2>What Zay-ab Smells Like</h2><p>Zay-ab opens with a bright, clean sparkle. <strong>Aldehydes</strong> give a crisp, fizzy, powdery-clean sparkle, softened by <strong>lily of the valley</strong> and a touch of <strong>rose</strong>.</p><p>Then the character shows. <strong>Frankincense</strong> brings a smoky, resinous, almost spiritual warmth, and <strong>labdanum</strong> adds a rich, leathery amber depth. The <strong>mystikal</strong> accord makes the heart feel mysterious and smooth rather than heavy.</p><p>The base is soft and lasting: clean <strong>white musk</strong>, sweet balsamic <strong>benzoin</strong> and the salty, skin-like glow of <strong>ambergris</strong>. It sits close to the skin and stays there, the kind of trail that is noticed in a hug.</p>',
+				'wear'  => '<h2>When to Wear Zay-ab</h2><ul><li><strong>Jummah, Eid and family gatherings:</strong> the incense heart feels traditional and respectful.</li><li><strong>Weddings and formal evenings:</strong> royal and elegant with a lehenga, saree or evening dress.</li><li><strong>Autumn and winter:</strong> resins and amber shine in cool air.</li><li><strong>Office in cooler months:</strong> two sprays give a quiet, confident aura.</li></ul>',
+				'tip'   => '<strong>Spray on fabric for the incense effect.</strong> A light mist on a dupatta or shawl keeps the frankincense heart noticeable for the whole evening.',
 				'faq'   => array(
 					'What is an oriental perfume?' => 'Oriental (or amber) perfumes are built on warm notes such as resins, incense, amber, vanilla and musk. Zay-ab is an oriental scent centred on frankincense and labdanum.',
+					'Is Zay-ab a perfume for women?' => 'Yes. Zay-ab is an oriental perfume for women, with rose and lily of the valley on top and a warm frankincense, musk and ambergris base.',
 					'Is Zay-ab suitable for Eid?' => 'Yes. Its frankincense, benzoin and ambergris give it a festive, traditional warmth that suits Eid and family occasions.',
 					'Is Zay-ab strong?' => 'It has a clear presence but a smooth, close-to-skin base. Two to three sprays are enough for most occasions.',
 				),
