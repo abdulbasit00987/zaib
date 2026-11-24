@@ -260,7 +260,7 @@ function mrzaib_home_media_url( $key ) {
  * exist yet is added later, on the first admin visit after it is created.
  */
 function mrzaib_product_video_list() {
-	return array( 'hoor', 'kireza', 'oud-x', 'raaz', 'velora', 'zauq', 'mehfil', 'dazor', 'brave', 'baraan' );
+	return array( 'hoor', 'kireza', 'oud-x', 'raaz', 'velora', 'zauq', 'mehfil', 'dazor', 'brave', 'baraan', 'tusqan', 'obsession', 'elara', 'aura' );
 }
 
 function mrzaib_sideload_theme_file( $rel, $title ) {
