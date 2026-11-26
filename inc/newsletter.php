@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 define( 'MRZAIB_ES_SLUG', 'email-subscribers' );
 define( 'MRZAIB_ES_FILE', 'email-subscribers/email-subscribers.php' );
-define( 'MRZAIB_ES_V', 1 );
+define( 'MRZAIB_ES_V', 2 ); // v2: creates the plugin's email workflows (welcome email etc.), skipped by onboarding.
 
 function mrzaib_es_active() {
 	return function_exists( 'ES' ) && class_exists( 'ES_Handle_Subscription' );
@@ -81,6 +81,7 @@ function mrzaib_es_setup( $force = false ) {
 	update_option( 'ig_es_welcome_email_subject', sprintf( 'Welcome to %s!', $site ) );
 	update_option( 'ig_es_welcome_email_content', "Hi {{NAME}},\r\n\r\nThank you for subscribing to " . $site . "! You will be the first to know about our new perfumes, exclusive offers and latest news.\r\n\r\nShop now: " . home_url( '/' ) . "\r\n\r\nWarm regards,\r\nTeam " . $site );
 	update_option( 'ig_es_onboarding_complete', 'yes' );
+	mrzaib_es_workflows();
 
 	// Post Notification campaign: new blog posts + new products.
 	if ( isset( ES()->campaigns_db ) ) {
@@ -118,6 +119,43 @@ function mrzaib_es_setup( $force = false ) {
 	}
 	update_option( 'mrzaib_es_v', MRZAIB_ES_V );
 	return true;
+}
+
+/**
+ * Icegram Express 5.x sends the welcome / confirmation / admin emails through "Workflows" that its
+ * onboarding wizard creates. The theme skips that wizard, so create them here (and keep the welcome
+ * email switched on with the theme's text). Existing workflows are left as the admin set them,
+ * except the theme's welcome email which is (re)enabled on setup.
+ */
+function mrzaib_es_workflows() {
+	if ( ! isset( ES()->workflows_db ) || ! method_exists( ES()->workflows_db, 'get_notification_workflows' ) ) {
+		return;
+	}
+	$have = array();
+	foreach ( (array) ES()->workflows_db->get_workflows() as $w ) {
+		$w = (array) $w;
+		$have[ $w['name'] ] = $w;
+	}
+	foreach ( (array) ES()->workflows_db->get_notification_workflows() as $wf ) {
+		$name    = sanitize_title( $wf['title'] );
+		$welcome = 'ig_es_user_subscribed' === $wf['trigger_name'] && false !== strpos( $name, 'welcome' );
+		if ( isset( $have[ $name ] ) ) {
+			if ( $welcome ) {
+				ES()->workflows_db->update( (int) $have[ $name ]['id'], array( 'status' => 1, 'actions' => maybe_serialize( $wf['actions'] ) ) );
+			}
+			continue;
+		}
+		ES()->workflows_db->insert_workflow( array(
+			'name'         => $name,
+			'title'        => $wf['title'],
+			'trigger_name' => $wf['trigger_name'],
+			'actions'      => maybe_serialize( $wf['actions'] ),
+			'meta'         => maybe_serialize( array( 'when_to_run' => 'immediately' ) ),
+			'priority'     => 0,
+			'status'       => $welcome ? 1 : (int) $wf['status'],
+			'type'         => isset( $wf['type'] ) ? $wf['type'] : ( defined( 'IG_ES_WORKFLOW_TYPE_SYSTEM' ) ? IG_ES_WORKFLOW_TYPE_SYSTEM : 1 ),
+		) );
+	}
 }
 
 add_action( 'admin_init', function () {

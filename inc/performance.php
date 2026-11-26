@@ -175,10 +175,47 @@ add_filter( 'style_loader_tag', function ( $tag, $handle, $href ) {
  * ------------------------------------------------------------------ */
 function mrzaib_asset( $rel ) {
 	$min = preg_replace( '/\.(css|js)$/', '.min.$1', $rel );
-	if ( ! ( defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ) && file_exists( MRZAIB_DIR . $min ) && filemtime( MRZAIB_DIR . $min ) >= filemtime( MRZAIB_DIR . $rel ) ) {
-		$rel = $min;
+	$src = MRZAIB_DIR . $rel;
+	// The .min file is used only when it was built from exactly this source: its first line holds
+	// the source's md5 (/*mz:<md5>*/, written by build-min.sh). File dates are not trusted, because a
+	// GitHub/zip download gives every file the same date and a stale .min would win.
+	if ( ! ( defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ) && file_exists( MRZAIB_DIR . $min ) && mrzaib_min_matches( MRZAIB_DIR . $min, $src ) ) {
+		return array( MRZAIB_URI . $min, MRZAIB_VERSION . '.' . substr( mrzaib_src_md5( $src ), 0, 10 ) );
 	}
-	return array( MRZAIB_URI . $rel, MRZAIB_VERSION . '.' . filemtime( MRZAIB_DIR . $rel ) );
+	return array( MRZAIB_URI . $rel, MRZAIB_VERSION . '.' . substr( mrzaib_src_md5( $src ), 0, 10 ) );
+}
+
+/** md5 of a theme source file, cached per file date + size. */
+function mrzaib_src_md5( $path ) {
+	static $mem = array();
+	$key = basename( $path ) . ':' . filemtime( $path ) . ':' . filesize( $path );
+	if ( isset( $mem[ $key ] ) ) {
+		return $mem[ $key ];
+	}
+	$cache = get_option( 'mrzaib_asset_md5', array() );
+	if ( ! is_array( $cache ) ) {
+		$cache = array();
+	}
+	if ( empty( $cache[ $key ] ) ) {
+		foreach ( array_keys( $cache ) as $k ) {
+			if ( 0 === strpos( $k, basename( $path ) . ':' ) ) {
+				unset( $cache[ $k ] );
+			}
+		}
+		$cache[ $key ] = md5_file( $path );
+		update_option( 'mrzaib_asset_md5', $cache, true );
+	}
+	return $mem[ $key ] = $cache[ $key ];
+}
+
+function mrzaib_min_matches( $min, $src ) {
+	$fh = @fopen( $min, 'rb' ); // phpcs:ignore
+	if ( ! $fh ) {
+		return false;
+	}
+	$head = fread( $fh, 48 ); // phpcs:ignore
+	fclose( $fh ); // phpcs:ignore
+	return (bool) preg_match( '#^/\*mz:([a-f0-9]{32})\*/#', (string) $head, $m ) && $m[1] === mrzaib_src_md5( $src );
 }
 
 /* ------------------------------------------------------------------
