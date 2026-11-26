@@ -110,7 +110,12 @@ function mrzaib_video_product( $n ) {
  * as real media (with previews) and can be picked again from Media.
  * Only fields still using the theme default (or empty) are changed.
  */
-define( 'MRZAIB_HOME_MEDIA_V', 11 );
+define( 'MRZAIB_HOME_MEDIA_V', 12 ); // v12: hero 1/2/4 labels (Kahn-vahl Unisex, Arvon For Him, Zay-ab For Her).
+
+/** Version tag of a theme hero banner file: a new tag re-imports that banner. */
+function mrzaib_hero_media_tag( $rel ) {
+	return preg_match( '/hero-(1|2|4)-(desktop|mobile)\./', basename( (string) $rel ) ) ? 'p4' : 'p3'; // p4 (2026-11-27): category labels.
+}
 
 function mrzaib_home_media_items() {
 	$items = array();
@@ -120,9 +125,10 @@ function mrzaib_home_media_items() {
 		$items[ 'feat_icon_' . $i ]    = array( 'assets/images/icons/' . basename( mrzaib_feat_default_icon( $i ) ), mrzaib_feat_default_icon( $i ) );
 	}
 	foreach ( mrzaib_hero_defaults() as $i => $d ) {
-		$tag                       = 'p3'; // p2 = new prices (2026-11-18): Kahn-vahl Rs. 3,000, others Rs. 2,000.
-		$items[ 'hero_img_' . $i ] = array( 'assets/images/' . basename( strtok( $d[0], '?' ) ), $d[0], $tag );
-		$items[ 'hero_mob_' . $i ] = array( 'assets/images/' . basename( strtok( $d[1], '?' ) ), $d[1], $tag );
+		$ri                        = 'assets/images/' . basename( strtok( $d[0], '?' ) );
+		$rm                        = 'assets/images/' . basename( strtok( $d[1], '?' ) );
+		$items[ 'hero_img_' . $i ] = array( $ri, $d[0], mrzaib_hero_media_tag( $ri ) );
+		$items[ 'hero_mob_' . $i ] = array( $rm, $d[1], mrzaib_hero_media_tag( $rm ) );
 	}
 	/* Third value = version tag: a new tag imports the updated file again (v8 = 17 bottles on marble riser, band background kept). */
 	$items['promo_img_d'] = array( 'assets/images/promo-band-desktop.jpg', MRZAIB_URI . '/assets/images/promo-band-desktop.jpg', 'v8' );
@@ -531,7 +537,7 @@ function mrzaib_reset_hero_banners() {
 	foreach ( $hd as $i => $d ) {
 		foreach ( array( 'img' => 'desktop', 'mob' => 'mobile' ) as $f => $kind ) {
 			$rel  = 'assets/images/' . basename( strtok( $d[ 'img' === $f ? 0 : 1 ], '?' ) );
-			$tag  = $rel . '#p3';
+			$tag  = $rel . '#' . mrzaib_hero_media_tag( $rel );
 			$file = MRZAIB_DIR . '/' . $rel;
 			$id   = mrzaib_home_media_find( $tag );
 			if ( ! $id && file_exists( $file ) ) {
@@ -570,7 +576,7 @@ function mrzaib_reset_hero_banners() {
 	$used = array_map( 'intval', array_values( $map ) );
 	$olds = get_posts( array( 'post_type' => 'attachment', 'post_status' => 'inherit', 'numberposts' => -1, 'fields' => 'ids', 'meta_key' => '_mrzaib_src', 'meta_compare' => 'LIKE', 'meta_value' => 'assets/images/hero-' ) );
 	foreach ( $olds as $aid ) {
-		if ( ! in_array( (int) $aid, $used, true ) && false === strpos( (string) get_post_meta( $aid, '_mrzaib_src', true ), '#p3' ) ) {
+		if ( ! in_array( (int) $aid, $used, true ) && ! preg_match( '/#p[34]$/', (string) get_post_meta( $aid, '_mrzaib_src', true ) ) ) {
 			mrzaib_delete_theme_attachment( $aid ); // Kept when a page, product or setting still uses it.
 		}
 	}
