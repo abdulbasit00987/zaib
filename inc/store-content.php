@@ -65,22 +65,22 @@ function mrzaib_store_products() {
 		array(
 			'name'     => 'Arvon',
 			'slug'     => 'arvon-perfume',
-			'subtitle' => 'Long Lasting Unisex Perfume for Men & Women | 50ml',
+			'subtitle' => 'Long Lasting Fruity Spicy Perfume for Men | 50ml',
 			'sku'      => 'MZ-ARVON-50',
 			'regular'  => '2499',
 			'sale'     => '2000',
-			'cats'     => array( 'unisex' ),
+			'cats'     => array( 'men' ),
 			'images'   => array( 'arvon-main.jpg', 'arvon-banner.jpg', 'arvon-notes-top.jpg', 'arvon-notes-middle.jpg', 'arvon-notes-base.jpg' ),
-			'alts'     => array( 'Arvon long lasting unisex perfume by MR ZAIB 50ml black bottle', 'MR ZAIB Arvon unisex perfume fragrance notes', 'Arvon top notes pineapple nutmeg cinnamon red apple plum pepper cassia bitter orange', 'Arvon middle notes magnolia orchid lily of the valley jasmine moroccan rose iris', 'Arvon base notes cacao vanilla white musk amber sandalwood cedar' ),
+			'alts'     => array( 'Arvon long lasting perfume for men by MR ZAIB 50ml black bottle', 'MR ZAIB Arvon perfume for men fragrance notes', 'Arvon top notes pineapple nutmeg cinnamon red apple plum pepper cassia bitter orange', 'Arvon middle notes magnolia orchid lily of the valley jasmine moroccan rose iris', 'Arvon base notes cacao vanilla white musk amber sandalwood cedar' ),
 			'notes'    => array(
 				'Top Notes'    => 'Pineapple, Nutmeg, Cinnamon, Red Apple, Plum, Pepper, Cassia, Bitter Orange',
 				'Middle Notes' => 'Magnolia, Orchid, Lily-of-the-Valley, Jasmine, Moroccan Rose, Iris',
 				'Base Notes'   => 'Cacao, Vanilla, White Musk, Amber, Sandalwood, Cedar',
 			),
-			'short'    => '<p><strong>Arvon by MR ZAIB</strong> is a rich, long lasting unisex perfume for men and women. A juicy, spicy opening of <strong>pineapple, red apple, plum, cinnamon and bitter orange</strong> leads to a floral heart of <strong>magnolia, orchid, jasmine and Moroccan rose</strong>, then melts into a deep, warm base of <strong>cacao, vanilla, white musk, amber, sandalwood and cedar</strong>. A bold statement fragrance for evenings, parties and weddings.</p>'
-				. '<ul><li><strong>Top Notes:</strong> Pineapple, Nutmeg, Cinnamon, Red Apple, Plum, Pepper, Cassia, Bitter Orange</li><li><strong>Middle Notes:</strong> Magnolia, Orchid, Lily-of-the-Valley, Jasmine, Moroccan Rose, Iris</li><li><strong>Base Notes:</strong> Cacao, Vanilla, White Musk, Amber, Sandalwood, Cedar</li><li><strong>Size:</strong> 50ml</li><li><strong>For:</strong> Men &amp; Women (Unisex)</li></ul>',
-			'long'     => '<h2>Arvon: Long Lasting Unisex Perfume in Pakistan</h2>'
-				. '<p><strong>Arvon</strong> is a bold, luxurious unisex fragrance from <strong>MR ZAIB Luxury Perfumes</strong>, created for men and women who want a scent that gets noticed and remembered. Fruity and spicy at first, floral and elegant in the heart, and deep, warm and gourmand in the dry-down.</p>'
+			'short'    => '<p><strong>Arvon by MR ZAIB</strong> is a rich, long lasting perfume for men. A juicy, spicy opening of <strong>pineapple, red apple, plum, cinnamon and bitter orange</strong> leads to a floral heart of <strong>magnolia, orchid, jasmine and Moroccan rose</strong>, then melts into a deep, warm base of <strong>cacao, vanilla, white musk, amber, sandalwood and cedar</strong>. A bold statement fragrance for evenings, parties and weddings.</p>'
+				. '<ul><li><strong>Top Notes:</strong> Pineapple, Nutmeg, Cinnamon, Red Apple, Plum, Pepper, Cassia, Bitter Orange</li><li><strong>Middle Notes:</strong> Magnolia, Orchid, Lily-of-the-Valley, Jasmine, Moroccan Rose, Iris</li><li><strong>Base Notes:</strong> Cacao, Vanilla, White Musk, Amber, Sandalwood, Cedar</li><li><strong>Size:</strong> 50ml</li><li><strong>For:</strong> Men</li></ul>',
+			'long'     => '<h2>Arvon: Long Lasting Perfume for Men in Pakistan</h2>'
+				. '<p><strong>Arvon</strong> is a bold, luxurious fragrance for men from <strong>MR ZAIB Luxury Perfumes</strong>, created for men who want a scent that gets noticed and remembered. Fruity and spicy at first, floral and elegant in the heart, and deep, warm and gourmand in the dry-down.</p>'
 				. '<h3>Fragrance Notes of Arvon</h3>'
 				. '<p><strong>Top Notes: Pineapple, Nutmeg, Cinnamon, Red Apple, Plum, Pepper, Cassia and Bitter Orange.</strong> A fresh blend of fruity, spicy and citrus notes that ignites the senses: juicy pineapple and apple warmed by cinnamon, nutmeg and pepper.</p>'
 				. '<p><strong>Middle Notes: Magnolia, Orchid, Lily-of-the-Valley, Jasmine, Moroccan Rose and Iris.</strong> A floral heart of elegance, where every note blooms with sophistication.</p>'
@@ -88,16 +88,16 @@ function mrzaib_store_products() {
 				. '<h3>Fragrance Profile</h3>'
 				. '<ul><li><strong>Family:</strong> Fruity Spicy, Floral, Gourmand Amber Woody</li><li><strong>Character:</strong> Rich, warm, sweet, seductive</li><li><strong>Best season:</strong> Winter, autumn and evenings all year</li><li><strong>Occasions:</strong> Parties, weddings, dinners, date nights and special events</li></ul>'
 				. '<h3>Why Choose MR ZAIB Arvon?</h3>'
-				. '<ul><li>Rich fruity-spicy opening, elegant floral heart and gourmand cacao-vanilla base</li><li>Long lasting unisex fragrance with strong projection</li><li>Perfect for him, for her, or to share</li><li>Luxurious 50ml crystal-cut black bottle with gold crown cap, a perfect gift</li><li>Premium quality at Rs. 2,000</li><li>Cash on Delivery all over Pakistan</li></ul>'
+				. '<ul><li>Rich fruity-spicy opening, elegant floral heart and gourmand cacao-vanilla base</li><li>Long lasting men&#8217;s fragrance with strong projection</li><li>A confident signature scent for him, and a perfect gift for men</li><li>Luxurious 50ml crystal-cut black bottle with gold crown cap, a perfect gift</li><li>Premium quality at Rs. 2,000</li><li>Cash on Delivery all over Pakistan</li></ul>'
 				. '<h3>How to Apply</h3>'
 				. '<p>Spray 3 to 4 times on pulse points (neck, wrists, chest and behind the ears) from about 15 cm. Apply on clean, moisturised skin and do not rub, so the fragrance lasts longer.</p>'
-				. '<p>Looking for the <strong>best unisex perfume in Pakistan</strong> that smells rich, warm and lasts all night? Order <strong>Arvon by MR ZAIB</strong> online today.</p>',
-			'tags'     => array( 'Arvon', 'Unisex Perfume', 'Perfume for Men and Women', 'Unisex Perfume Pakistan', 'Long Lasting Perfume', 'Fruity Perfume', 'Spicy Perfume', 'Gourmand Perfume', 'Vanilla Perfume', 'Amber Perfume', 'Winter Perfume', 'Party Perfume', 'Wedding Perfume', 'Luxury Perfume', 'MR ZAIB' ),
+				. '<p>Looking for the <strong>best perfume for men in Pakistan</strong> that smells rich, warm and lasts all night? Order <strong>Arvon by MR ZAIB</strong> online today.</p>',
+			'tags'     => array( 'Arvon', 'Perfume for Men', 'Men Perfume Pakistan', 'Gift for Him', 'Long Lasting Perfume', 'Fruity Perfume', 'Spicy Perfume', 'Gourmand Perfume', 'Vanilla Perfume', 'Amber Perfume', 'Winter Perfume', 'Party Perfume', 'Wedding Perfume', 'Luxury Perfume', 'MR ZAIB' ),
 			'seo'      => array(
-				'title'    => 'Arvon Long Lasting Unisex Perfume 50ml | MR ZAIB Pakistan',
-				'desc'     => 'Shop Arvon by MR ZAIB, a long lasting unisex perfume with pineapple, cinnamon, Moroccan rose, cacao, vanilla and amber. 50ml, Rs. 2,000. COD in Pakistan.',
-				'focus'    => 'Arvon unisex perfume',
-				'keywords' => 'Arvon perfume, Arvon unisex perfume, MR ZAIB Arvon, unisex perfume, unisex perfume Pakistan, perfume for men and women, long lasting unisex perfume, fruity spicy perfume, cacao vanilla perfume, gourmand perfume, party perfume, wedding perfume, winter perfume, luxury perfume Pakistan, perfume under 3000',
+				'title'    => 'Arvon Long Lasting Perfume for Men 50ml | MR ZAIB Pakistan',
+				'desc'     => 'Shop Arvon by MR ZAIB, a long lasting perfume for men with pineapple, cinnamon, Moroccan rose, cacao, vanilla and amber. 50ml, Rs. 2,000. COD in Pakistan.',
+				'focus'    => 'Arvon perfume for men',
+				'keywords' => 'Arvon perfume, Arvon perfume for men, MR ZAIB Arvon, perfume for men, men perfume Pakistan, best perfume for men, long lasting perfume for men, fruity spicy perfume, cacao vanilla perfume, gourmand perfume, party perfume, wedding perfume, winter perfume, luxury perfume Pakistan, perfume under 3000',
 			),
 		),
 		array(
@@ -1200,7 +1200,7 @@ add_action( 'admin_init', 'mrzaib_apply_prices_v2', 30 );
  * (short/long description, subtitle, tags, Yoast title/description/focus keyphrase). Photos,
  * prices, reviews and videos are not touched. Bump MRZAIB_RECAT_V to run again.
  */
-define( 'MRZAIB_RECAT_V', 1 );
+define( 'MRZAIB_RECAT_V', 2 ); // v2 (user, 2026-11-27): Arvon -> Men.
 
 function mrzaib_apply_recat_v1() {
 	if ( ! function_exists( 'wc_get_product' ) || ! function_exists( 'mrzaib_install_categories' ) ) {
@@ -1208,7 +1208,7 @@ function mrzaib_apply_recat_v1() {
 	}
 	$cats = mrzaib_install_categories();
 	foreach ( mrzaib_store_products() as $d ) {
-		if ( ! in_array( $d['slug'], array( 'kahn-vahl-perfume', 'zay-ab-perfume' ), true ) ) {
+		if ( ! in_array( $d['slug'], array( 'kahn-vahl-perfume', 'zay-ab-perfume', 'arvon-perfume' ), true ) ) {
 			continue;
 		}
 		$ex = mrzaib_find_store_product( $d );
@@ -1237,19 +1237,28 @@ function mrzaib_apply_recat_v1() {
 		update_post_meta( $pid, '_yoast_wpseo_title', $d['seo']['title'] );
 		update_post_meta( $pid, '_yoast_wpseo_metadesc', $d['seo']['desc'] );
 		update_post_meta( $pid, '_yoast_wpseo_focuskw', $d['seo']['focus'] );
-		foreach ( array_merge( array( $prod->get_image_id() ), $prod->get_gallery_image_ids() ) as $k => $aid ) {
-			if ( $aid && isset( $d['alts'][ $k ] ) && (string) get_post_meta( $aid, '_mrzaib_src', true ) !== '' ) {
-				update_post_meta( $aid, '_wp_attachment_image_alt', $d['alts'][ $k ] );
+		// Alt text of the theme's own product images (matched by file name; admin uploads untouched).
+		$aids = array_merge( array( $prod->get_image_id() ), $prod->get_gallery_image_ids() );
+		$aids = array_merge( $aids, array_map( 'intval', (array) get_post_meta( $pid, '_mrzaib_note_imgs', true ) ) );
+		foreach ( array_unique( array_filter( $aids ) ) as $aid ) {
+			$file = basename( (string) get_attached_file( $aid ) );
+			foreach ( $d['images'] as $k => $src ) {
+				$base = pathinfo( $src, PATHINFO_FILENAME );
+				if ( isset( $d['alts'][ $k ] ) && preg_match( '/^(mrzaib-|mr-zaib-)?' . preg_quote( $base, '/' ) . '(-\\d+)?(-scaled)?\\./', $file ) ) {
+					update_post_meta( $aid, '_wp_attachment_image_alt', $d['alts'][ $k ] );
+					break;
+				}
 			}
 		}
 	}
-	// Hero slide links still pointing at the old Men category for these two slides.
+	// Hero slide links of these products still pointing at an old gender category.
 	if ( function_exists( 'mrzaib_hero_defaults' ) && function_exists( 'mrzaib_cat_link' ) ) {
 		foreach ( mrzaib_hero_defaults() as $i => $hd ) {
 			$b = basename( (string) strtok( $hd[0], '?' ) );
-			if ( in_array( $b, array( 'hero-1-desktop.jpg', 'hero-4-desktop.jpg' ), true ) ) {
+			if ( in_array( $b, array( 'hero-1-desktop.jpg', 'hero-2-desktop.jpg', 'hero-4-desktop.jpg' ), true ) ) {
 				$cur = (string) get_theme_mod( 'mrzaib_hero_link_' . $i, '' );
-				if ( '' === $cur || untrailingslashit( $cur ) === untrailingslashit( mrzaib_cat_link( 'men' ) ) ) {
+				$old = array_map( 'untrailingslashit', array( mrzaib_cat_link( 'men' ), mrzaib_cat_link( 'women' ), mrzaib_cat_link( 'unisex' ) ) );
+				if ( '' === $cur || in_array( untrailingslashit( $cur ), $old, true ) ) {
 					set_theme_mod( 'mrzaib_hero_link_' . $i, $hd[2] );
 				}
 			}
@@ -1258,6 +1267,7 @@ function mrzaib_apply_recat_v1() {
 	if ( function_exists( 'mrzaib_install_blogs' ) ) {
 		mrzaib_install_blogs( 'kahn-vahl-fresh-aquatic-perfume-for-men' );
 		mrzaib_install_blogs( 'zay-ab-oriental-frankincense-perfume-for-men' );
+		mrzaib_install_blogs( 'arvon-unisex-perfume-for-evenings-and-weddings' );
 	}
 	update_option( 'mrzaib_recat_v', MRZAIB_RECAT_V );
 }

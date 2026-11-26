@@ -151,7 +151,7 @@ if ( ! defined( 'MRZAIB_HERO_MAX' ) ) {
 function mrzaib_hero_defaults() {
 	$d = array(
 		1 => array( mrzaib_img( 'hero-1-desktop.jpg' ), mrzaib_img( 'hero-1-mobile.jpg' ), mrzaib_product_slug_link( 'kahn-vahl-perfume', 'unisex' ), 'Kahn-vahl long lasting unisex perfume for men and women by MR ZAIB' ),
-		2 => array( mrzaib_img( 'hero-2-desktop.jpg' ), mrzaib_img( 'hero-2-mobile.jpg' ), mrzaib_cat_link( 'unisex' ), 'Arvon unisex perfume by MR ZAIB' ),
+		2 => array( mrzaib_img( 'hero-2-desktop.jpg' ), mrzaib_img( 'hero-2-mobile.jpg' ), mrzaib_product_slug_link( 'arvon-perfume', 'men' ), 'Arvon long lasting perfume for men by MR ZAIB' ),
 		3 => array( mrzaib_img( 'hero-3-desktop.jpg' ), mrzaib_img( 'hero-3-mobile.jpg' ), mrzaib_shop_link(), 'The MR ZAIB luxury perfume collection' ),
 		4 => array( mrzaib_img( 'hero-4-desktop.jpg' ), mrzaib_img( 'hero-4-mobile.jpg' ), mrzaib_product_slug_link( 'zay-ab-perfume', 'women' ), 'Zay-ab long lasting oriental perfume for women by MR ZAIB' ),
 		5 => array( mrzaib_img( 'hero-5-desktop.jpg' ), mrzaib_img( 'hero-5-mobile.jpg' ), mrzaib_product_slug_link( 'hoor-perfume', 'women' ), 'Hoor long lasting floral perfume for women by MR ZAIB' ),

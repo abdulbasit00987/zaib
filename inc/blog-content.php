@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MRZAIB_BLOG_V', 12 );
+define( 'MRZAIB_BLOG_V', 13 );
 
 /** Fragrance-notes block used inside the articles. */
 function mrzaib_blog_notes_html( $top, $heart, $base ) {
@@ -81,22 +81,22 @@ function mrzaib_blog_posts() {
 		),
 		array(
 			'slug'    => 'arvon-unisex-perfume-for-evenings-and-weddings',
-			'title'   => 'Arvon: A Bold Unisex Perfume for Evenings, Parties and Wedding Season',
+			'title'   => 'Arvon: A Bold Perfume for Men for Evenings, Parties and Wedding Season',
 			'product' => 'arvon-perfume',
 			'name'    => 'Arvon',
 			'image'   => 'blog-arvon.jpg',
-			'alt'     => 'Arvon unisex perfume for men and women by MR ZAIB black bottle',
-			'excerpt' => 'Juicy pineapple and spice, a bouquet of rose, jasmine and orchid, and a deep cacao and vanilla base. Arvon is the MR ZAIB scent made to be noticed, by men and women alike.',
-			'tags'    => array( 'Arvon', 'Unisex Perfume', 'Wedding Perfume', 'Party Perfume', 'Evening Perfume' ),
-			'seo'     => array( 'Arvon Unisex Perfume: Notes, Occasions & Tips | MR ZAIB Blog', 'Arvon by MR ZAIB is a bold unisex perfume with pineapple, spice, rose, jasmine, cacao, vanilla and amber. Perfect for evenings, parties and weddings.', 'Arvon unisex perfume' ),
+			'alt'     => 'Arvon long lasting perfume for men by MR ZAIB black bottle',
+			'excerpt' => 'Juicy pineapple and spice, a bouquet of rose, jasmine and orchid, and a deep cacao and vanilla base. Arvon is the MR ZAIB scent for men made to be noticed.',
+			'tags'    => array( 'Arvon', 'Perfume for Men', 'Men Perfume Pakistan', 'Wedding Perfume', 'Party Perfume', 'Evening Perfume' ),
+			'seo'     => array( 'Arvon Perfume for Men: Notes, Occasions & Tips | MR ZAIB Blog', 'Arvon by MR ZAIB is a bold perfume for men with pineapple, spice, rose, jasmine, cacao, vanilla and amber. Perfect for evenings, parties and weddings.', 'Arvon perfume for men' ),
 			'body'    => array(
-				'intro' => '<p>Some perfumes whisper. <strong>Arvon</strong> makes an entrance. Created by <strong>MR ZAIB</strong> as a <strong>unisex perfume for men and women</strong>, it is rich, fruity, spicy and warm, built for nights when you want people to ask, "What are you wearing?"</p><p>From mehndi functions to late dinners and winter parties, Arvon is the bottle to reach for when the occasion deserves more than a simple fresh scent.</p>',
+				'intro' => '<p>Some perfumes whisper. <strong>Arvon</strong> makes an entrance. Created by <strong>MR ZAIB</strong> as a <strong>long lasting perfume for men</strong>, it is rich, fruity, spicy and warm, built for nights when you want people to ask, "What are you wearing?"</p><p>From mehndi functions to late dinners and winter parties, Arvon is the bottle to reach for when the occasion deserves more than a simple fresh scent.</p>',
 				'notes' => array( 'Pineapple, Nutmeg, Cinnamon, Red Apple, Plum, Pepper, Cassia, Bitter Orange', 'Magnolia, Orchid, Lily-of-the-Valley, Jasmine, Moroccan Rose, Iris', 'Cacao, Vanilla, White Musk, Amber, Sandalwood, Cedar' ),
-				'story' => '<h2>What Arvon Smells Like</h2><p>The opening is a burst of energy. Juicy <strong>pineapple, red apple and plum</strong> meet warm <strong>cinnamon, nutmeg and pepper</strong>, with a bright twist of <strong>bitter orange</strong>. It is fruity without being childish and spicy without being harsh.</p><p>As it settles, a full floral heart appears: <strong>magnolia, orchid, jasmine and Moroccan rose</strong>, smoothed by powdery <strong>iris</strong>. This is the part that makes Arvon truly unisex. It is elegant on a woman and adds a refined, modern edge on a man.</p><p>The base is pure comfort and luxury: dark <strong>cacao</strong>, creamy <strong>vanilla</strong>, soft <strong>white musk</strong>, glowing <strong>amber</strong> and the dry woods of <strong>sandalwood and cedar</strong>. It is a gourmand, woody trail that lingers on clothes long after the night ends.</p>',
-				'wear'  => '<h2>When to Wear Arvon</h2><ul><li><strong>Weddings and functions:</strong> rich enough to stand out in a crowded hall.</li><li><strong>Evening parties and dinners:</strong> the cacao and vanilla base feels warm and inviting.</li><li><strong>Winter:</strong> spice and amber bloom beautifully in cool weather.</li><li><strong>Couples:</strong> one bottle both partners can share.</li></ul>',
+				'story' => '<h2>What Arvon Smells Like</h2><p>The opening is a burst of energy. Juicy <strong>pineapple, red apple and plum</strong> meet warm <strong>cinnamon, nutmeg and pepper</strong>, with a bright twist of <strong>bitter orange</strong>. It is fruity without being childish and spicy without being harsh.</p><p>As it settles, a full floral heart appears: <strong>magnolia, orchid, jasmine and Moroccan rose</strong>, smoothed by powdery <strong>iris</strong>. This is the part that gives Arvon its refined, modern edge, elegant without losing its masculine confidence.</p><p>The base is pure comfort and luxury: dark <strong>cacao</strong>, creamy <strong>vanilla</strong>, soft <strong>white musk</strong>, glowing <strong>amber</strong> and the dry woods of <strong>sandalwood and cedar</strong>. It is a gourmand, woody trail that lingers on clothes long after the night ends.</p>',
+				'wear'  => '<h2>When to Wear Arvon</h2><ul><li><strong>Weddings and functions:</strong> rich enough to stand out in a crowded hall.</li><li><strong>Evening parties and dinners:</strong> the cacao and vanilla base feels warm and inviting.</li><li><strong>Winter:</strong> spice and amber bloom beautifully in cool weather.</li><li><strong>Gifting:</strong> a bold, luxurious gift for husbands, brothers and friends.</li></ul>',
 				'tip'   => '<strong>Go easy in the daytime.</strong> Arvon is powerful. One spray on the neck and one on the chest is plenty for the day; add a third for evening events.',
 				'faq'   => array(
-					'Is Arvon for men or women?' => 'Both. Arvon is a unisex perfume: the fruity spice and woods suit men, and the rose, jasmine and orchid heart suits women.',
+					'Is Arvon for men or women?' => 'Arvon is a perfume for men. Its fruity spice, warm woods and cacao-vanilla base are made for him, with a refined floral heart that keeps it elegant.',
 					'Is Arvon good for weddings?' => 'Yes. Its rich spicy-floral opening and warm cacao, vanilla and amber base make it one of the best MR ZAIB choices for weddings and evening events.',
 					'Can I wear Arvon in summer?' => 'You can, especially at night. In hot daytime weather, use fewer sprays because the warm base becomes stronger in heat.',
 				),

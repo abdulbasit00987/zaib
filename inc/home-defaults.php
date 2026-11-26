@@ -6,7 +6,7 @@
  */
 
 function mrzaib_seo_default_intro() {
-	return '<strong>MR ZAIB Luxury Perfumes</strong> is a Pakistani perfume brand creating <strong>long lasting perfumes</strong> for men, women and unisex lovers. Our promise is simple: <em>Leave Your Presence</em>. Choose from seventeen signature 50ml fragrances: <strong>perfumes for men</strong> like RAAZ, ZAUQ, Mehfil, Dazor, Brave, Baraan, Tusqan and Aura, <strong>perfumes for women</strong> like Zay-ab, Hoor and Kireza, and <strong>unisex perfumes</strong> like Kahn-vahl, Arvon, Velora, OUD X, Obsession and Elara, with prices from Rs. 2,000 and Cash on Delivery all over Pakistan. Whether you want a fresh everyday scent, an <strong>office perfume</strong>, a <strong>leather perfume</strong>, a sweet <strong>vanilla perfume</strong>, an <strong>oud perfume</strong>, a bakhoor-style Arabic fragrance, a wedding perfume or a thoughtful gift, MR ZAIB has the <strong>best perfume in Pakistan</strong> for you.';
+	return '<strong>MR ZAIB Luxury Perfumes</strong> is a Pakistani perfume brand creating <strong>long lasting perfumes</strong> for men, women and unisex lovers. Our promise is simple: <em>Leave Your Presence</em>. Choose from seventeen signature 50ml fragrances: <strong>perfumes for men</strong> like RAAZ, ZAUQ, Mehfil, Dazor, Brave, Baraan, Tusqan, Aura and Arvon, <strong>perfumes for women</strong> like Zay-ab, Hoor and Kireza, and <strong>unisex perfumes</strong> like Kahn-vahl, Velora, OUD X, Obsession and Elara, with prices from Rs. 2,000 and Cash on Delivery all over Pakistan. Whether you want a fresh everyday scent, an <strong>office perfume</strong>, a <strong>leather perfume</strong>, a sweet <strong>vanilla perfume</strong>, an <strong>oud perfume</strong>, a bakhoor-style Arabic fragrance, a wedding perfume or a thoughtful gift, MR ZAIB has the <strong>best perfume in Pakistan</strong> for you.';
 }
 
 function mrzaib_seo_default_more() {
@@ -23,13 +23,13 @@ function mrzaib_seo_default_more() {
 		'<p>' . $p( 'baraan-perfume', 'Baraan perfume for men' ) . ', inspired by Bakhour, brings the warmth of traditional bakhoor in amber, woods and vanilla with a soft floral fruity glow. A rich Arabic-style perfume for Eid, Jummah and weddings.</p>' .
 		'<p>' . $p( 'tusqan-perfume', 'Tusqan perfume for men' ) . ', inspired by Tuscan Leather, is a bold <strong>leather perfume</strong> of raspberry, saffron and thyme, olibanum and jasmine, on suede, leather, woods and amber. A luxurious evening and winter scent.</p>' .
 		'<p>' . $p( 'aura-perfume', 'Aura perfume for men' ) . ', inspired by Office for Men, is a clean <strong>office perfume for men</strong> of ambroxan, bergamot and orris root, with woods, ambergris, amber and jasmine over musk, patchouli and cashalox. Fresh and professional all day.</p>' .
+		'<p>' . $p( 'arvon-perfume', 'Arvon perfume for men' ) . ' is a bold, long lasting evening scent: pineapple, red apple and spice with Moroccan rose, jasmine and iris, finishing on cacao, vanilla, white musk and amber. Made for weddings, parties and winter nights.</p>' .
 		'<h3>Best Long Lasting Perfumes for Women in Pakistan</h3>' .
 		'<p>' . $p( 'zay-ab-perfume', 'Zay-ab perfume for women' ) . ' (Zayab) is a royal <strong>oriental perfume for women</strong>, with rose, frankincense, labdanum, white musk, benzoin and ambergris, made for weddings, Eid, Jummah and winter nights.</p>' .
 		'<p>' . $p( 'hoor-perfume', 'Hoor perfume for women' ) . ', inspired by Myton Floral, is a sweet fruity floral scent in a pink bottle: black currant, pineapple and red apple bloom into rose, freesia and peony over musk, iris and sandalwood.</p>' .
 		'<p>' . $p( 'kireza-perfume', 'Kireza perfume for women' ) . ', inspired by Megamari, is a bold, glamorous fragrance of raspberry, rose and black currant with a fresh marine heart and a musk, ambroxan and cedar base, made for parties, weddings and evenings out.</p>' .
 		'<h3>Best Unisex Perfumes for Men and Women</h3>' .
 		'<p>' . $p( 'kahn-vahl-perfume', 'Kahn-vahl unisex perfume' ) . ' is a fresh aquatic <strong>unisex perfume for men and women</strong> in a deep blue bottle, with coconut water, jasmine, iris, vanilla, sandalwood and amber for the office, outings and summer evenings.</p>' .
-		'<p>' . $p( 'arvon-perfume', 'Arvon unisex perfume' ) . ' blends pineapple, red apple and spice with Moroccan rose, jasmine and iris, finishing on cacao, vanilla, white musk and amber.</p>' .
 		'<p>' . $p( 'velora-perfume', 'Velora unisex perfume' ) . ', inspired by Bidford, is a dark rose and leather scent: tomato leaf, spices and tuberose, dried rose and iris, on amber, metallic notes and leather.</p>' .
 		'<p>' . $p( 'oud-x-perfume', 'OUD X unisex oud perfume' ) . ', inspired by Ouray, blends bergamot and citrus with cinnamon and apple, drying down to ambergris, musk and rich woods, a modern oud-style fragrance for men and women.</p>' .
 		'<p>' . $p( 'obsession-perfume', 'Obsession unisex perfume' ) . ', inspired by Forbidden Craving, is a sweet <strong>vanilla amber perfume</strong>: blood orange, bergamot and cardamom, red apple, peach and rose, on vanilla absolute, amber, benzoin, sandalwood and musk.</p>' .
@@ -49,16 +49,16 @@ function mrzaib_seo_text_norm( $v ) {
 	return trim( preg_replace( '/\s+/u', ' ', $v ) );
 }
 
-/* SEO text v6 (Kahn-vahl unisex, Zay-ab women): a saved Customizer value that is exactly an older theme text
+/* SEO text v7 (Arvon men; v6 Kahn-vahl unisex, Zay-ab women): a saved Customizer value that is exactly an older theme text
    (all earlier theme versions, compared in full) is cleared once, so the new text shows.
    Any text the admin edited, even partly, is left alone. */
 add_action( 'init', function () {
-	if ( (int) get_option( 'mrzaib_seo_text_v' ) >= 6 ) {
+	if ( (int) get_option( 'mrzaib_seo_text_v' ) >= 7 ) {
 		return;
 	}
 	$legacy = array(
-		'mrzaib_seo_intro' => array( '4823c3321a89b53dc268748635925abf', '69f1dbd24ce6d4f13b7b5be5ff8cd5a4', '9aab0950071b68d3a27c9eb131b9e395', 'f9aef12726eece03dc190530523eaabb', 'f19149fcd0204bad400dc6fdf1c48d07' ),
-		'mrzaib_seo_more'  => array( '517e98424fcf6224bcfcb448b2054e9b', 'e89f51e0e24785b1772a5998effd3bd1', '70cb6e02b9e548f13f73d01210fc3eee', '53fe61d22943e99d51067bc31ec72874', '9b79ddb959f53bf86745d24cb1054cdd' ),
+		'mrzaib_seo_intro' => array( '4823c3321a89b53dc268748635925abf', '69f1dbd24ce6d4f13b7b5be5ff8cd5a4', '9aab0950071b68d3a27c9eb131b9e395', 'f9aef12726eece03dc190530523eaabb', 'f19149fcd0204bad400dc6fdf1c48d07', '500f3313f71a2494ee4b5959fbe944b4' ),
+		'mrzaib_seo_more'  => array( '517e98424fcf6224bcfcb448b2054e9b', 'e89f51e0e24785b1772a5998effd3bd1', '70cb6e02b9e548f13f73d01210fc3eee', '53fe61d22943e99d51067bc31ec72874', '9b79ddb959f53bf86745d24cb1054cdd', 'b051a175c688961017283a793fd5c382' ),
 	);
 	foreach ( $legacy as $mod => $hashes ) {
 		$v = (string) get_theme_mod( $mod, '' );
@@ -66,7 +66,7 @@ add_action( 'init', function () {
 			remove_theme_mod( $mod );
 		}
 	}
-	update_option( 'mrzaib_seo_text_v', 6 );
+	update_option( 'mrzaib_seo_text_v', 7 );
 }, 20 );
 
 /** Theme icon file for feature N (1-4). */
