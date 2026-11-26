@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MRZAIB_BLOG_V', 13 );
+define( 'MRZAIB_BLOG_V', 14 );
 
 /** Fragrance-notes block used inside the articles. */
 function mrzaib_blog_notes_html( $top, $heart, $base ) {
@@ -464,6 +464,31 @@ function mrzaib_blog_posts() {
 				'end'   => '<h2>The Verdict</h2><p><strong>Aura</strong> is clean, polished and confident, the perfect office perfume for men. If you want a fresh woody scent for every workday, Aura belongs in your collection.</p>',
 			),
 		),
+		array(
+			'slug'    => 'perfume-tester-box-find-your-signature-scent',
+			'title'   => 'MR ZAIB Tester Box: Try 5 Long Lasting Perfumes and Find Your Signature Scent',
+			'product' => 'tester-box',
+			'name'    => 'MR ZAIB Tester Box',
+			'image'   => 'blog-tester-box.jpg',
+			'alt'     => 'MR ZAIB perfume tester box with 5 perfume testers Kahn-vahl Arvon Zay-ab Dazor OUD X',
+			'excerpt' => 'Five 5ml Eau de Parfum testers in one luxury box: Kahn-vahl, Arvon, Zay-ab, Dazor and OUD X. The easiest way to find your signature MR ZAIB scent before buying a full bottle.',
+			'tags'    => array( 'Tester Box', 'Perfume Tester Box', 'Perfume Sample Set', 'Perfume Gift Set', 'Perfume Testers' ),
+			'seo'     => array( 'Perfume Tester Box: Try 5 MR ZAIB Perfumes | MR ZAIB Blog', 'The MR ZAIB Perfume Tester Box has 5 long lasting perfume testers (5ml each): Kahn-vahl, Arvon, Zay-ab, Dazor and OUD X. How to test and choose your signature scent.', 'perfume tester box' ),
+			'body'    => array(
+				'intro' => '<p>Buying perfume online is exciting, but choosing just one scent without smelling it can be hard. That is why we made the <strong>MR ZAIB Perfume Tester Box</strong>: <strong>five 5ml Eau de Parfum testers</strong> in a luxury black gift box, so you can wear each fragrance on your own skin and find the one that truly feels like you.</p>',
+				'notes' => array(),
+				'story' => '<h2>What Is Inside the Tester Box</h2><ul><li><strong>Kahn-vahl:</strong> a fresh aquatic <strong>unisex perfume</strong> of coconut water, jasmine and iris over vanilla, sandalwood and amber.</li><li><strong>Arvon:</strong> a bold <strong>perfume for men</strong> of pineapple and spice, Moroccan rose and jasmine, on cacao, vanilla and amber.</li><li><strong>Zay-ab:</strong> a royal oriental <strong>perfume for women</strong> of rose, frankincense, labdanum, white musk and ambergris.</li><li><strong>Dazor:</strong> a fresh fruity <strong>perfume for men</strong> of apple, lemon and bergamot, rose and teak wood, with a vanilla musk finish.</li><li><strong>OUD X:</strong> a modern, fresh <strong>oud perfume</strong> for men and women, with bergamot, cinnamon and apple over ambergris, musk and woods.</li></ul><p>Each tester holds the same high concentration perfume oil as our 50ml bottles, so the performance you feel is the real thing.</p>',
+				'wear'  => '<h2>How to Test Perfume the Right Way</h2><ul><li><strong>One scent per day:</strong> your nose gets tired after two or three fragrances.</li><li><strong>Test on skin, not paper:</strong> spray once on the wrist or neck and do not rub.</li><li><strong>Wait for the dry-down:</strong> smell it again after 30 minutes and after 4 hours; the base notes tell you how it really lasts.</li><li><strong>Ask a friend:</strong> others notice your trail better than you do.</li></ul><h2>Who Is the Tester Box For?</h2><ul><li><strong>First-time buyers</strong> who want to try MR ZAIB before a full bottle.</li><li><strong>Gifting:</strong> a ready-made perfume gift set for him, for her or for couples.</li><li><strong>Travellers and office-goers:</strong> pocket-size 5ml sprays for touch-ups.</li></ul>',
+				'tip'   => '<strong>Keep a small note of each day\'s scent.</strong> Write how long it lasted and how many compliments it got. By day five, your signature scent chooses itself.',
+				'faq'   => array(
+					'How many perfumes are in the MR ZAIB Tester Box?' => 'Five testers of 5ml each: Kahn-vahl, Arvon, Zay-ab, Dazor and OUD X.',
+					'Are the testers long lasting?' => 'Yes. They are Eau de Parfum with the same oil concentration as our 50ml bottles.',
+					'Is the Tester Box a good gift?' => 'Yes. It comes in a luxury black magnetic box with the gold MR ZAIB logo, perfect for birthdays, Eid and weddings.',
+					'What is the price of the Tester Box?' => 'Rs. 2,000 with Cash on Delivery all over Pakistan.',
+				),
+				'end'   => '<h2>The Verdict</h2><p>The <strong>MR ZAIB Tester Box</strong> is the smartest way to start your fragrance journey: five long lasting perfumes, one luxury box, and plenty of sprays to find the scent that will <em>leave your presence</em>.</p>',
+			),
+		),
 	);
 }
 
@@ -471,8 +496,7 @@ function mrzaib_blog_posts() {
 function mrzaib_blog_content( $d ) {
 	$b = $d['body'];
 	return $b['intro']
-		. '<h2>The Fragrance Notes of ' . $d['name'] . '</h2>'
-		. mrzaib_blog_notes_html( $b['notes'][0], $b['notes'][1], $b['notes'][2] )
+		. ( empty( $b['notes'] ) ? '' : '<h2>The Fragrance Notes of ' . $d['name'] . '</h2>' . mrzaib_blog_notes_html( $b['notes'][0], $b['notes'][1], $b['notes'][2] ) )
 		. $b['story']
 		. $b['wear']
 		. mrzaib_blog_tips_html( $d['name'], $b['tip'] )

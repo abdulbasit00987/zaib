@@ -670,6 +670,44 @@ function mrzaib_store_products() {
 				'keywords' => 'Aura perfume, Aura perfume for men, MR ZAIB Aura, perfume for men, men perfume Pakistan, long lasting perfume for men, office perfume for men, fresh perfume for men, woody perfume for men, ambroxan perfume, musk perfume for men, amber perfume, inspired by Office for Men, Office for Men inspired perfume Pakistan, everyday perfume for men, best perfume for men in Pakistan, gift for him',
 			),
 		),
+		array(
+			'name'     => 'MR ZAIB Tester Box',
+			'slug'     => 'tester-box',
+			'subtitle' => 'Perfume Tester Box: 5 Long Lasting Perfume Testers x 5ml | Kahn-vahl, Arvon, Zay-ab, Dazor, OUD X',
+			'sku'      => 'MZ-TESTER-BOX-5',
+			'regular'  => '2499',
+			'sale'     => '2000',
+			'cats'     => array( 'tester' ),
+			'images'   => array( 'tester-box-main.jpg', 'tester-box-inside.jpg' ),
+			'alts'     => array( 'MR ZAIB perfume tester box with 5 long lasting perfume testers 5ml Kahn-vahl Arvon Zay-ab Dazor OUD X', 'MR ZAIB tester box 5ml eau de parfum testers Kahn-vahl Arvon Zay-ab Dazor OUD X' ),
+			'notes'    => array(
+				'Kahn-vahl' => 'Fresh aquatic, unisex',
+				'Arvon'     => 'Fruity spicy gourmand, for men',
+				'Zay-ab'    => 'Oriental frankincense, for women',
+				'Dazor'     => 'Fresh fruity, for men',
+				'OUD X'     => 'Fresh oud woody, unisex',
+			),
+			'short'    => '<p><strong>The MR ZAIB Tester Box</strong> is the easiest way to discover our <strong>long lasting perfumes</strong> before you buy a full bottle. Inside a luxurious black gift box are <strong>5 perfume testers of 5ml each</strong>: <strong>Kahn-vahl, Arvon, Zay-ab, Dazor and OUD X</strong>, covering fresh, spicy, oriental, fruity and oud scents for men, women and unisex lovers. Try each one on your skin, find your signature scent, or gift the whole set.</p>'
+				. '<ul><li><strong>Kahn-vahl:</strong> Fresh aquatic (Unisex)</li><li><strong>Arvon:</strong> Fruity spicy gourmand (Men)</li><li><strong>Zay-ab:</strong> Oriental frankincense (Women)</li><li><strong>Dazor:</strong> Fresh fruity (Men)</li><li><strong>OUD X:</strong> Fresh oud woody (Unisex)</li><li><strong>Size:</strong> 5 x 5ml Eau de Parfum testers</li><li><strong>For:</strong> Men, Women &amp; Unisex</li></ul>',
+			'long'     => '<h2>MR ZAIB Perfume Tester Box: 5 Long Lasting Perfume Testers in Pakistan</h2>'
+				. '<p>Not sure which fragrance is right for you? The <strong>MR ZAIB Perfume Tester Box</strong> lets you try five of our best selling <strong>long lasting perfumes</strong> in convenient <strong>5ml spray testers</strong>. Each tester is Eau de Parfum with the same high concentration oil as our 50ml bottles, so you get the real performance and projection, not a watered-down sample.</p>'
+				. '<h3>What Is Inside the Tester Box</h3>'
+				. '<ul><li><strong>Kahn-vahl (5ml):</strong> a fresh aquatic unisex perfume with coconut water, jasmine, iris, vanilla, sandalwood and amber.</li><li><strong>Arvon (5ml):</strong> a bold perfume for men with pineapple, cinnamon, Moroccan rose, cacao, vanilla and amber.</li><li><strong>Zay-ab (5ml):</strong> an oriental perfume for women with rose, frankincense, labdanum, white musk, benzoin and ambergris.</li><li><strong>Dazor (5ml):</strong> a fresh fruity perfume for men with apple, lemon, bergamot, rose, teak wood and vanilla musk.</li><li><strong>OUD X (5ml):</strong> a fresh oud-style unisex perfume with bergamot, cinnamon, apple, ambergris, musk and rich woods.</li></ul>'
+				. '<h3>Why Choose the MR ZAIB Tester Box?</h3>'
+				. '<ul><li>Try 5 perfumes before buying a full 50ml bottle</li><li>Real Eau de Parfum testers with long lasting performance</li><li>Fresh, spicy, oriental, fruity and oud scents in one box</li><li>Perfume for men, women and unisex in one set</li><li>Pocket-size 5ml sprays, perfect for travel, office bags and gym bags</li><li>Luxury black magnetic gift box with gold MR ZAIB logo, a perfect gift</li><li>Premium quality at Rs. 2,000</li><li>Cash on Delivery all over Pakistan</li></ul>'
+				. '<h3>Perfect Perfume Gift Set</h3>'
+				. '<p>The Tester Box is a thoughtful <strong>perfume gift set</strong> for birthdays, Eid, weddings, anniversaries and Valentine\'s Day, for him, for her or for a couple to share.</p>'
+				. '<h3>How to Use</h3>'
+				. '<p>Try one tester per day. Spray 1 to 2 times on your wrist or neck from about 15 cm, and do not rub. Notice how the scent changes over a few hours, then choose your favourite as a full 50ml bottle.</p>'
+				. '<p>Looking for the <strong>best perfume tester box in Pakistan</strong> or a <strong>perfume sample set</strong> to find your signature scent? Order the <strong>MR ZAIB Tester Box</strong> online today.</p>',
+			'tags'     => array( 'Tester Box', 'Perfume Tester Box', 'Perfume Testers', 'Perfume Tester', 'Perfume Sample Set', 'Perfume Discovery Set', 'Perfume Gift Set', 'Mini Perfume Set', '5ml Perfume', 'Travel Perfume', 'Perfume for Men', 'Perfume for Women', 'Unisex Perfume', 'Long Lasting Perfume', 'Gift for Him', 'Gift for Her', 'Kahn-vahl', 'Arvon', 'Zay-ab', 'Dazor', 'OUD X', 'Luxury Perfume', 'MR ZAIB' ),
+			'seo'      => array(
+				'title'    => 'Perfume Tester Box 5 x 5ml | Long Lasting Perfume Testers | MR ZAIB',
+				'desc'     => 'Shop the MR ZAIB Perfume Tester Box: 5 long lasting perfume testers (5ml each) of Kahn-vahl, Arvon, Zay-ab, Dazor and OUD X in a luxury gift box. Rs. 2,000. COD in Pakistan.',
+				'focus'    => 'perfume tester box',
+				'keywords' => 'perfume tester box, perfume testers, perfume tester box Pakistan, perfume sample set, perfume discovery set, perfume gift set, mini perfume set, 5ml perfume, travel perfume, MR ZAIB tester box, long lasting perfume testers, perfume for men and women, gift box perfume Pakistan, Kahn-vahl tester, Arvon tester, Zay-ab tester, Dazor tester, OUD X tester',
+			),
+		),
 	);
 }
 
